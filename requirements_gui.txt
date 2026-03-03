@@ -1,0 +1,10 @@
+# GUI
+streamlit==1.52.2
+
+# Database
+sqlalchemy==2.0.45
+psycopg2-binary==2.9.11
+
+# Utils
+pandas==2.3.3
+python-dotenv==1.2.1

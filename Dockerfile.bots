@@ -1,0 +1,13 @@
+FROM python:3.11-slim
+
+WORKDIR /app
+
+COPY requirements_bots.txt .
+
+RUN pip install --no-cache-dir -r requirements_bots.txt
+
+COPY app/notifications ./app/notifications
+COPY app/models ./app/models
+COPY app/database ./app/database
+COPY app/cfg ./app/cfg
+COPY config ./config

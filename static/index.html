@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>DJI Stream Test</title>
+</head>
+<body>
+    <h3>Live</h3>
+    <img id="live" width="640">
+
+    <h3>Detection</h3>
+    <img id="detection" width="640">
+
+    <script>
+        const live = new WebSocket('ws://localhost:8000/ws/live');
+        const det = new WebSocket('ws://localhost:8000/ws/detection');
+
+        live.onmessage = e => {
+            document.getElementById('live').src = URL.createObjectURL(e.data);
+        };
+
+        det.onmessage = e => {
+            document.getElementById('detection').src = URL.createObjectURL(e.data);
+        };
+    </script>
+</body>
+</html>

@@ -1,0 +1,5 @@
+{
+  "USE_DB": true,
+  "USE_TELEGRAM": false,
+  "USE_DISCORD": false
+}
